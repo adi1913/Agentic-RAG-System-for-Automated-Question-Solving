@@ -1,0 +1,28 @@
+Question 3.
+"Elephant Toothpaste" is an interesting chemistry experiment: 30–35% hydrogen peroxide is mixed with detergent. The oxygen gas produced from the decomposition of hydrogen peroxide gets trapped by the detergent solution, forming bubbles, and this foam shoots out like a fountain. The chemical reaction is known as:
+2H₂O₂(l) → 2H₂O(l) + O₂(g), ΔH = −196 kJ/mol, activation energy Eₐ¹ = 76 kJ/mol
+When a small amount of potassium iodide (KI) solution is added, the foaming effect becomes more pronounced. Student Xiao An measures the activation energy after adding KI as Eₐ² = 57 kJ/mol and the heat of reaction as ΔH₂ = Q kJ/mol. Xiao An also finds that after adding KI, the iodide ions participate in the reaction through two sub-reactions, Reaction A and Reaction B:
+
+Reaction A: H₂O₂(l) + I⁻(aq) → Y(aq) + H₂O(l)
+Reaction B: H₂O₂(l) + Y(aq) → Z(aq) + H₂O(l) + O₂(g)
+
+Both reactions are balanced. The rate of Reaction A is slower than Reaction B, and Xiao An observes that the amount of iodide ions does not decrease after the reaction. Based on the above observations, which of the following statements are correct?
+
+(A) Q > 196
+(B) Y is IO₃⁻
+(C) Z is I⁻
+(D) The activation energy of Reaction A is less than that of Reaction B
+(E) Hydrogen peroxide acts as both an oxidizing agent and a reducing agent in this experiment
+
+Answer: C
+
+Question 14.
+The method for detecting sulfate ion concentration is as follows: first, add an appropriate amount of hydrochloric acid to acidify the sample solution, then add barium chloride solution, which produces a white precipitate. After weighing, the amount of sulfate ions in the sample can be determined. Student Li obtained a sample, followed the above method to produce a barium sulfate precipitate, filtered it using a pre-weighed filter paper, placed the filter paper and precipitate into a pre-weighed crucible, dried it in an oven, and finally weighed the total mass of the precipitate, filter paper, and crucible to calculate the sulfate ion concentration. After the experiment, the measured result was found to be higher than the actual concentration. Which of the following could be the reasons for this error?
+
+(A) The filter paper was not completely dried during the final weighing
+(B) The sample solution contained insoluble solid impurities
+(C) During filtration, some powder passed through the filter paper and was lost
+(D) Some sample solution was spilled during the process before barium chloride was added
+(E) The empty crucible was not completely dried before its initial weighing, but was completely dried during the final weighing of the precipitate, filter paper, and crucible
+
+Answer: D
